@@ -61,7 +61,7 @@
     // téléphones et tablettes (application Companion, noms fictifs)
     const phones = [["tel_paul", "Téléphone Paul", "Google Pixel 8", 82, "discharging", "home", "Maison-5G", 54, "Wi-Fi"],
       ["tel_julie", "Téléphone Julie", "Samsung Galaxy S23", 14, "discharging", "not_home", null, 31, "cellular"],
-      ["tab_salon", "Tablette salon", "Lenovo Tab M8", 63, "charging", "home", "Maison", 72, "wifi"],
+      ["tab_salon", "Tablette salon", "Galaxy Tab A9", 63, "charging", "home", "Maison", 72, "wifi"],
       ["tab_leo", "Tablette Léo", "Xiaomi Pad 6", 100, "full", "home", "Maison", 18, "wifi"]];
     for (const [k, name, model, bat, bs, where, ssid, store, net] of phones) {
       devices[k] = { id: k, name, manufacturer: model.split(" ")[0], model: model.split(" ").slice(1).join(" ") };
@@ -140,7 +140,7 @@
     cover("cover.sdb_rdc_volet_fenetre", 0, "sdbrdc", "Salle de bain");
     cover("cover.salle_a_manger_volet_fenetre", 70, "sam", "Fenêtre séjour");
     cover("cover.salle_a_manger_volet_baie_2", 70, "sam", "Baie séjour");
-    cover("cover.cuisine_volet_fenetre", 100, "cuisine", "Fenêtre cuisine");
+    cover("cover.cuisine_volet_fenetre", 100, "cuisine", "Baie cuisine");
     cover("cover.cuisine_volet_porte", 0, "cuisine", "Porte cuisine");
     // tuiles du bas
     s("input_boolean.sdb_rdc_max2h", "off", {});
