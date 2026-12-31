@@ -2165,7 +2165,7 @@ const TQ_PIDS = {
   k21: "mil_km", kff1238: "obd_volt", kff1204: "trip_km", kff1268: "trip_moving", kff1266: "trip_time", kff1272: "trip_avg",
   kff1208: "trip_l100", kff1207: "l100", kff5203: "l100_long", kff1258: "co2", kff1225: "torque", kff1226: "hp", kff129a: "phone",
 };
-// PID propres au véhicule (définitions personnalisées Torque) : Renault Laguna III (Mode 22) et Mercedes SLK R170 (bloc 21 01)
+// PID propres au véhicule (définitions personnalisées Torque) : Mode 22 et bloc 21 01
 const TQ_CUSTOM = {
   k222006: "odometer", k222201: "tank", k22287f: "tank", k222007: "oil", k2101_slktemp33: "oil", k2101_slkpres29: "boost",
   k2101_slkgear: "gear", k222057: "alternator", k222168: "starts",
@@ -2227,7 +2227,7 @@ class MaisonTorqueCard extends MaisonCard {
     // batterie BM6 au nom du véhicule (« Batterie Renault » pour « Renault »)
     const bm = Object.entries(reg).filter(([id, e]) => isBmPlatform(e.platform) && hass.states[id]?.attributes?.device_class === "voltage");
     for (const d of Object.values(map)) {
-      // « Batterie Renault » ↔ « Renault Laguna » : le nom de la batterie sans « Batterie » doit figurer dans celui de la voiture, ou l'inverse
+      // « Batterie Clio » ↔ « Clio grise » : le nom de la batterie sans « Batterie » doit figurer dans celui de la voiture, ou l'inverse
       const car = d.name.toLowerCase();
       const hit = bm.find(([, e]) => {
         const n = String(devs[e.device_id]?.name_by_user || devs[e.device_id]?.name || "").toLowerCase().replace(/\bbatterie\b|\bbattery\b/g, "").trim();

@@ -402,12 +402,12 @@ Les voitures des intégrations [OBD2HA](https://github.com/Marlboro62/obd2-home-
 - **en route** (application connectée) : vitesse, régime, température du liquide de refroidissement (rouge à partir de 105 °C) et consommation instantanée ;
 - **à l'arrêt** : le **dernier trajet** (distance, durée en mouvement, vitesse moyenne, consommation) et depuis quand ;
 - la **zone** (« À la maison », « Absente » ou le nom de la zone, jamais l'adresse ni la carte) ;
-- des pastilles : **voyant moteur** (distance parcourue voyant allumé, en rouge), **batterie** (tension du boîtier BM6 dont le nom contient celui de la voiture, ex. « Batterie Clio » pour « Clio »), **carburant**, **kilométrage** (PID propre au véhicule, ex. « Laguna - Kilométrage total ») et consommation moyenne.
+- des pastilles : **voyant moteur** (distance parcourue voyant allumé, en rouge), **batterie** (tension du boîtier BM6 dont le nom contient celui de la voiture, ex. « Batterie Clio » pour « Clio »), **carburant**, **kilométrage** (PID propre au véhicule, ex. « Clio - Kilométrage total ») et consommation moyenne.
 
 **PID propres au véhicule** (définitions personnalisées `torque_sensor_definitions.yaml`), reconnus d'après leur clé :
 
-- Renault Laguna III (Mode 22) : kilométrage total (`k222006`), carburant dans le réservoir (`k222201`, sinon `k22287f`), température d'huile (`k222007`), puissance de l'alternateur, cumul des démarrages ; vitesse, régime, liquide de refroidissement et air d'admission (`k222001` à `k222003`, `k22240d`) servent de secours si les PID standard ne sont pas lus ;
-- Mercedes SLK R170 (bloc `21 01`) : température d'huile (`k2101_slktemp33`), pression de suralimentation (`k2101_slkpres29`) et rapport engagé (`k2101_slkgear`).
+- Voitures lues en Mode 22 : kilométrage total (`k222006`), carburant dans le réservoir (`k222201`, sinon `k22287f`), température d'huile (`k222007`), puissance de l'alternateur, cumul des démarrages ; vitesse, régime, liquide de refroidissement et air d'admission (`k222001` à `k222003`, `k22240d`) servent de secours si les PID standard ne sont pas lus ;
+- Voitures lues par le bloc `21 01` : température d'huile, pression de suralimentation et rapport engagé.
 
 En route, l'huile (rouge à partir de 130 °C), le turbo et le rapport s'ajoutent aux tuiles ; à l'arrêt, la dernière température d'huile apparaît en pastille.
 
