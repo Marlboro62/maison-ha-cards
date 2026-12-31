@@ -29,7 +29,6 @@
 # Cartes Maison HA
 
 [![Release](https://img.shields.io/github/v/release/Marlboro62/maison-ha-cards)](https://github.com/Marlboro62/maison-ha-cards/releases)
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
 [![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![Licence](https://img.shields.io/github/license/Marlboro62/maison-ha-cards)](LICENSE)
 [![Home Assistant 2024.4+](https://img.shields.io/badge/Home%20Assistant-2024.4%2B-41BDF5.svg)](https://www.home-assistant.io/)
@@ -92,12 +91,10 @@ L'énergie et Tempo ont leurs propres cartes : [Cartes Linky Énergie](https://g
 
 ## Installation
 
-### Avec HACS (recommandé)
+### Avec le Marketplace (recommandé)
 
-1. Dans HACS, cherchez **Cartes Maison HA** et installez-les.
+1. Dans le **Marketplace** de Home Assistant (appelé HACS avant la version 2026.11), cherchez **Cartes Maison HA** et installez-les.
 2. Rechargez la page (Ctrl+F5).
-
-Si la carte n'apparaît pas encore dans la recherche de HACS, ajoutez le dépôt à la main : menu **⋮** → **Dépôts personnalisés**, adresse `https://github.com/Marlboro62/maison-ha-cards`, type **Tableau de bord** (Dashboard), puis cherchez **Cartes Maison HA**.
 
 ### Manuellement
 
@@ -374,7 +371,7 @@ Un appareil **muet** (éteint, application arrêtée), dont aucun capteur n'a é
 type: custom:maison-batteries-card
 ```
 
-Les batteries 12 V suivies par un boîtier **BM6** (intégration [Battery Monitor BM6](https://github.com/Marlboro62/hass-bm6), HACS) sont trouvées seules, même si leurs entités ont été renommées ou masquées. Pour chacune :
+Les batteries 12 V suivies par un boîtier **BM6** (intégration [Battery Monitor BM6](https://github.com/Marlboro62/hass-bm6), Marketplace) sont trouvées seules, même si leurs entités ont été renommées ou masquées. Pour chacune :
 
 - **tension** en grand, en orange sous `volt_warn` (12,3 V), en rouge sous `volt_alert` (12,0 V) ;
 - **charge** en % avec sa barre, l'état (« Au repos », « En charge »), la température et l'heure de la dernière mesure ;
@@ -579,14 +576,14 @@ AGPL-3.0 ([LICENSE](LICENSE)). Les versions publiées avant le 12/12/2026 resten
 
 ## Nom du projet et forks
 
-Ce dépôt est la seule source officielle de **Cartes Maison HA** (releases, HACS, support),
+Ce dépôt est la seule source officielle de **Cartes Maison HA** (releases, Marketplace, support),
 maintenu par [Marlboro62](https://github.com/Marlboro62).
 
 La licence AGPL-3.0 autorise à copier, modifier et redistribuer le code, à condition de rester sous AGPL-3.0, de publier le code source de la version modifiée (y compris pour un service accessible par le réseau) et de conserver les mentions de copyright. Si vous publiez une version modifiée :
 
 - gardez les mentions de copyright du fichier [`LICENSE`](https://github.com/Marlboro62/maison-ha-cards/blob/main/LICENSE) (© Marlboro62) ;
 - **donnez-lui un autre nom** et d'autres types de carte (`custom:maison-…-card` sont ceux de ce dépôt) :
-  Home Assistant ne peut pas charger deux cartes du même type, et personne ne doit confondre les deux versions dans HACS ;
+  Home Assistant ne peut pas charger deux cartes du même type, et personne ne doit confondre les deux versions dans le Marketplace ;
 - ne la présentez pas comme la version officielle et n'orientez pas vers ce dépôt les demandes
   de support qui concernent votre version.
 
